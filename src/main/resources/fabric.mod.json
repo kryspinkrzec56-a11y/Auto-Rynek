@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "xyzclient",
+  "version": "1.0.0",
+  "name": "XYZ Client",
+  "description": "Auto rynek.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.xyz.client.XyzClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
